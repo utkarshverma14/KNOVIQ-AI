@@ -1,0 +1,11 @@
+llama-index
+langchain
+langchain-community
+chromadb
+sentence-transformers
+pypdf
+python-dotenv
+streamlit
+google-generativeai
+llama-index-llms-gemini
+llama-index-embeddings-huggingface

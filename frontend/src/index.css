@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#F6F8F7;
+  font-family:Inter, sans-serif;
+}
+/* Hide Sidebar Scrollbar */
+
+.sidebar-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.sidebar-scroll {
+  scrollbar-width: none;
+}
